@@ -93,7 +93,7 @@ function App() {
   return (
     <div className="app">
       <header className="app__header">
-        <h1 className="app__title">Crossword Generator<span className="app__powered">by NaikLabs</span></h1>
+        <h1 className="app__title">Gridword<span className="app__powered">by NaikLabs</span></h1>
         <p className="app__subtitle">AI-powered puzzles on any topic</p>
       </header>
 

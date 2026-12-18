@@ -22,7 +22,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger("crossword.api")
 
-app = FastAPI(title="Crossword Generator API")
+app = FastAPI(title="Gridword API")
 
 app.add_middleware(
     CORSMiddleware,
