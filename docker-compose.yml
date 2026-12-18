@@ -1,7 +1,11 @@
+# Pinned to the old project name so the existing crossword-data volume
+# (crossword-generator_crossword-data) is kept after the folder rename.
+name: crossword-generator
+
 services:
   crossword:
     build: .
-    container_name: crossword-generator
+    container_name: gridword
     ports:
       - "8099:8000"
     env_file:
