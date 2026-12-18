@@ -3,6 +3,8 @@
 **A crossword about anything, in a minute.** Type any topic and get a playable, shareable
 crossword with AI-written clues.
 
+Play it at **[crosswords.naiklabs.dev](https://crosswords.naiklabs.dev)**.
+
 ## Job to be done
 
 **When** I want a puzzle about something specific to me or my group, **I want to** get a proper

@@ -9,8 +9,8 @@
 
 | | |
 |---|---|
-| **Status** | Working app (FastAPI + React, Docker); public repo; ad-supported, with bring-your-own-key |
-| **Last reviewed** | 2026-12-17 |
+| **Status** | Live at [crosswords.naiklabs.dev](https://crosswords.naiklabs.dev) (FastAPI + React, self-hosted in Docker); public repo; ad-supported, with bring-your-own-key |
+| **Last reviewed** | 2026-12-18 |
 | **PR/FAQ** | [PRFAQ.md](PRFAQ.md) |
 
 ## The job
