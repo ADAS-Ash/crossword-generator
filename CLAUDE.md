@@ -1,4 +1,4 @@
-# Crossword Generator
+# Gridword
 
 ## Job to be done
 

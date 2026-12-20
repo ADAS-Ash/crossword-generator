@@ -1,4 +1,4 @@
-# Crossword Generator — PR/FAQ
+# Gridword — PR/FAQ
 
 > **Working-backwards draft, not for publication.** Written as if launch day has happened, to test
 > the job in [JTBD.md](JTBD.md). Customer quotes are illustrative composites, not real people.
@@ -6,11 +6,11 @@
 
 ## Press release
 
-### Naik Labs launches Crossword Generator: a fresh crossword about anything, in under a minute
+### Naik Labs launches Gridword: a fresh crossword about anything, in under a minute
 
 #### Football fans, teachers and quiz hosts can turn any topic into a playable, shareable crossword with clues that are actually right
 
-**UK, launch day** — Naik Labs today launched Crossword Generator, a free web app that
+**UK, launch day** — Naik Labs today launched Gridword, a free web app that
 turns any topic into a proper crossword in under a minute. Type a topic, choose a grid size, and
 it writes the answers and clues, fits them into a numbered grid and lets you solve it in the
 browser or share it with a link.
@@ -20,7 +20,7 @@ transfer window, your book club's novel or Year 6's science topic, you have to m
 making one by hand takes an evening. Word-list tools still leave you to think of the words and
 write the clues; chatbots give you a list, not a grid you can play.
 
-**The solution.** Crossword Generator does the whole job. An AI model picks the answers and writes
+**The solution.** Gridword does the whole job. An AI model picks the answers and writes
 the clues; for recent topics it checks facts against a web search first, so this week's news is
 right. A grid builder fits the answers together, and the puzzle opens in a clean in-browser
 player with a clue panel, keyboard navigation, a timer and scoring.

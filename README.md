@@ -1,9 +1,11 @@
-# Crossword Generator
+# Gridword
 
 **A crossword about anything, in a minute.** Type any topic and get a playable, shareable
 crossword with AI-written clues.
 
-Play it at **[crosswords.naiklabs.dev](https://crosswords.naiklabs.dev)**.
+Play it at **[gridword.naiklabs.dev](https://gridword.naiklabs.dev)**.
+
+A crossword grid, and the grid you start a race from.
 
 ## Job to be done
 
@@ -32,7 +34,7 @@ With Docker:
 
 ```sh
 cp .env.example .env      # set LLM_PROVIDER and an API key; "mock" needs no key
-docker compose up --build
+docker compose up -d --build
 ```
 
 Then open http://localhost:8099.
@@ -42,3 +44,7 @@ For frontend development, `npm run dev` in `frontend/` starts Vite on port 5173.
 ## Licence
 
 [MIT](LICENSE)
+
+---
+
+A NaikLabs project · [naiklabs.dev](https://naiklabs.dev)

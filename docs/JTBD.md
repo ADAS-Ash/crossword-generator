@@ -1,15 +1,15 @@
-# Crossword Generator — Job to be done
+# Gridword — Job to be done
 
 > **Executive summary.** People who want a crossword about something they care about (a team's
 > transfer window, a friend's birthday, this week's lesson) can't get one: newspaper puzzles are
-> about whatever the setter chose, and hand-making one takes hours. Crossword Generator makes a
+> about whatever the setter chose, and hand-making one takes hours. Gridword makes a
 > playable crossword on any topic in under a minute. Type the topic, pick the size, and an AI
 > writes the words and clues, checking current facts against search when the topic is recent.
 > Solve it in the browser or share it with a link.
 
 | | |
 |---|---|
-| **Status** | Live at [crosswords.naiklabs.dev](https://crosswords.naiklabs.dev) (FastAPI + React, self-hosted in Docker); public repo; ad-supported, with bring-your-own-key |
+| **Status** | Live at [gridword.naiklabs.dev](https://gridword.naiklabs.dev) (FastAPI + React, self-hosted in Docker); public repo; ad-supported, with bring-your-own-key |
 | **Last reviewed** | 2026-12-18 |
 | **PR/FAQ** | [PRFAQ.md](PRFAQ.md) |
 
@@ -47,7 +47,7 @@ still fresh.
 - **Emotional:** "It's about *my* thing, and the clues are actually right."
 - **Signal:** puzzles generated and completed; shared puzzles opened.
 
-## How Crossword Generator does the job
+## How Gridword does the job
 
 1. **Any topic, any size.** Type a topic and choose an 8–25 grid with 5–40 words.
 2. **Accurate on recent topics.** The model can ground words and clues in a web search, so
@@ -61,7 +61,7 @@ still fresh.
 |---|---|
 | **Tagline** | A crossword about anything, in a minute |
 | **One-liner** | Type any topic and get a playable, shareable crossword with AI-written clues in under a minute. |
-| **Elevator pitch** | Want a crossword on your football club's summer signings, your best friend's life or this week's spelling list? Type the topic, pick a size, and Crossword Generator writes the words and clues, checks recent facts against search, and fits them into a grid you can solve in your browser or send to a friend. |
+| **Elevator pitch** | Want a crossword on your football club's summer signings, your best friend's life or this week's spelling list? Type the topic, pick a size, and Gridword writes the words and clues, checks recent facts against search, and fits them into a grid you can solve in your browser or send to a friend. |
 | **Message pillars** | 1. Your topic, not the setter's. 2. Fresh: grounded in what's true this week. 3. Play now, share in a link. |
 | **Proof points** | Grids from 8×8 to 25×25; search-grounded clues; demo puzzles; free to play; bring your own API key for unlimited puzzles. |
 | **Problem line** | "Every crossword is about someone else's interests." |

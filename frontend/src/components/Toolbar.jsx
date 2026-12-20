@@ -76,10 +76,10 @@ function downloadGridAsImage(gridRef, puzzle) {
   ctx.fillStyle = '#0066cc'
   ctx.font = 'bold 16px sans-serif'
   ctx.textAlign = 'center'
-  ctx.fillText('Crossword Generator', totalWidth / 2, 22)
+  ctx.fillText('Gridword', totalWidth / 2, 22)
   ctx.fillStyle = '#999999'
   ctx.font = '11px sans-serif'
-  ctx.fillText('by NaikLabs  ·  crosswords.naiklabs.dev', totalWidth / 2, 34)
+  ctx.fillText('by NaikLabs  ·  gridword.naiklabs.dev', totalWidth / 2, 34)
 
   const topic = puzzle.metadata?.topic || 'Crossword'
   ctx.fillStyle = '#1a1a2e'
@@ -178,7 +178,7 @@ function downloadGridAsImage(gridRef, puzzle) {
   ctx.fillStyle = '#999999'
   ctx.font = '10px sans-serif'
   ctx.textAlign = 'center'
-  ctx.fillText(`${gridSz}×${gridSz}  ·  ${wordsPlaced} words  ·  Generated ${dateStr}  ·  crosswords.naiklabs.dev`, totalWidth / 2, footerY + 8)
+  ctx.fillText(`${gridSz}×${gridSz}  ·  ${wordsPlaced} words  ·  Generated ${dateStr}  ·  gridword.naiklabs.dev`, totalWidth / 2, footerY + 8)
 
   const link = document.createElement('a')
   link.download = `crossword-${(topic || 'puzzle').replace(/\s+/g, '-').toLowerCase()}.png`
