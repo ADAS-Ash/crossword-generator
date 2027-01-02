@@ -33,7 +33,7 @@
 .app__powered {
   margin-left: auto;
   font-size: var(--size-small);
-  color: var(--sky);
+  color: var(--bar-muted);
 }
 
 .app__footer {
@@ -72,7 +72,7 @@
 
 .app__subtitle {
   font-size: var(--size-text);
-  color: var(--sky);
+  color: var(--bar-muted);
 }
 
 .app__form-section {

@@ -7,6 +7,7 @@
   --fg: #3a0a1b;
   --fg-muted: #6d5059;
   --border: #dfd3d8;
+  --field-line: #8f7a82; /* field edges: at least 3:1 */
   --cell-bg: #ffffff;
   --cell-black: #6b1232;
   --cell-border: #b89aa6;
@@ -30,6 +31,7 @@
   --shadow: rgba(58, 10, 27, 0.08);
   --bar: #6b1232;
   --bar-line: #93385a;
+  --bar-muted: #e0bfcc; /* quiet text in the bar. Sky is for things you can tap */
   --sky: #a9d8f0;
   --cloud: #f3fafd;
   --radius: 8px;
@@ -52,6 +54,7 @@
     --fg: #f3fafd;
     --fg-muted: #a9b1bb;
     --border: #323842;
+    --field-line: #737c88;
     --cell-bg: #1f2228;
     --cell-black: #6b1232;
     --cell-border: #4a525e;
@@ -75,6 +78,7 @@
     --shadow: rgba(0, 0, 0, 0.3);
     --bar: #14161a;
     --bar-line: #323842;
+    --bar-muted: #a9b1bb;
   }
 }
 
@@ -86,6 +90,7 @@
   --fg: #f3fafd;
   --fg-muted: #a9b1bb;
   --border: #323842;
+  --field-line: #737c88;
   --cell-bg: #1f2228;
   --cell-black: #6b1232;
   --cell-border: #4a525e;
@@ -109,6 +114,7 @@
   --shadow: rgba(0, 0, 0, 0.3);
   --bar: #14161a;
   --bar-line: #323842;
+  --bar-muted: #a9b1bb;
 }
 
 *,
